@@ -46,7 +46,7 @@ const projects = [
   {
     emoji: '🏠',
     gradient: 'linear-gradient(135deg, #2a1a1a, #2a2010)',
-    tag: 'Map Roblox',
+    tag: 'Blom ada duit buat deploy',
     title: 'Coming Soon',
     desc: 'Proyek baru sedang dalam pengerjaan. Stay tuned!',
     tech: [],
