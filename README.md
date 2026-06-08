@@ -1,4 +1,4 @@
-# 🚀 Portfolio — Rangga Pratama
+# 🚀 Portfolio — Martin Hattarajasa
 
 Portfolio interaktif 3D dibangun dengan Next.js 14, Framer Motion, dan Tailwind CSS.
 
