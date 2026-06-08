@@ -125,7 +125,7 @@ export default function Hero() {
           className="hero-role hero-animate"
           style={{ animationDelay: '0.35s' }}
         >
-          Full Stack Developer & UI/UX Designer — saya merancang dan membangun
+          Full Stack Developer — saya merancang dan membangun
           pengalaman digital yang fungsional, estetis, dan berkesan.
         </p>
 
