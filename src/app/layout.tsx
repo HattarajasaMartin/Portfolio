@@ -4,7 +4,7 @@ import '@/styles/globals.css'
 
 export const metadata: Metadata = {
   title: 'Martin Hatta Rajasa — Portfolio',
-  description: 'Full Stack Developer & UI/UX Designer',
+  description: 'Full Stack Developer',
 }
 
 export default function RootLayout({

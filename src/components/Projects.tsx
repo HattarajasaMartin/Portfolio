@@ -9,7 +9,7 @@ const projects = [
     title: 'TravelKu',
     desc: 'Aplikasi travel modern untuk merencanakan perjalanan, mencari destinasi memakai Ai, dan fitur total budget perjalan.',
     tech: ['Next.js', 'TypeScript', 'Tailwind', 'Vercel'],
-    href: 'https://travelku-3ndiog60z-martin-hattarajasa-s-projects.vercel.app/login',
+    href: 'https://travelku-five.vercel.app/login',
     hasAlien: true,
     image: '/images/travelku-preview.webp',
   },
